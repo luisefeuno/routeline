@@ -33,7 +33,7 @@ session_start();
 <meta name="description" content="Optimiza la gestión comercial y el control de llamadas con nuestro sistema eficiente y fácil de usar.">
 <meta name="keywords" content="gestión comercial, control de llamadas, CRM, ventas, productividad">
 <meta name="author" content="RouteLine Plus">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="no index, no follow">
 
 
 <title>GESTIÓN COMERCIAL</title>
