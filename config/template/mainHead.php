@@ -13,15 +13,15 @@ session_start();
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RouteLine Plus">
 <meta name="twitter:description" content="Optimiza la gestión comercial y el control de llamadas con nuestro sistema eficiente y fácil de usar">
-<meta name="twitter:image" content="https://ra98.es/routeline/view/Home/public/img/logorouteline.png">
+<meta name="twitter:image" content="https://ra98.es/routeline/public/img/logorouteline.png">
 
 <!-- Facebook -->
 <meta property="og:url" content="https://ra98.es/routeline/view/Home/">
 <meta property="og:title" content="RouteLine Plus">
 <meta property="og:description" content="Optimiza la gestión comercial y el control de llamadas con nuestro sistema eficiente y fácil de usar.">
 
-<meta property="og:image" content="https://ra98.es/routeline/view/Home/public/img/logorouteline.png">
-<meta property="og:image:secure_url" content="https://ra98.es/routeline/view/Home/public/img/logorouteline.png">
+<meta property="og:image" content="https://ra98.es/routeline/public/img/logorouteline.png">
+<meta property="og:image:secure_url" content="https://ra98.es/routeline/public/img/logorouteline.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
