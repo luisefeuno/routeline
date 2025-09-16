@@ -1,0 +1,7 @@
+[2025-05-21 12:16:45] "Intento de borrar imagen - ID Método: 1, Imagen: mail-email-icon-template-black-color-editable-mail-email-icon-symbol-flat-illustration-for-graphic-and-web-design-free-vector.jpg"
+[2025-05-21 12:16:45] "Ruta completa: ..\/public\/img\/metodos\/mail-email-icon-template-black-color-editable-mail-email-icon-symbol-flat-illustration-for-graphic-and-web-design-free-vector.jpg"
+[2025-05-21 12:16:45] "Archivo eliminado físicamente: ..\/public\/img\/metodos\/mail-email-icon-template-black-color-editable-mail-email-icon-symbol-flat-illustration-for-graphic-and-web-design-free-vector.jpg"
+[2025-05-21 14:16:45] "Referencia de imagen eliminada en BD para método ID: 1"
+[2025-05-21 14:16:45] "Imagen predeterminada asignada correctamente para el método ID: 1"
+[2025-05-21 12:16:53] "Intento de obtener imagen - ID Método: 1"
+[2025-05-21 12:17:06] "Intento de obtener imagen - ID Método: 1"

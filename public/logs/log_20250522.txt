@@ -1,0 +1,7 @@
+[2025-05-22 10:51:35] "Intento de borrar imagen - ID Método: 38, Imagen: Fhc5481XwAIkIXM_1.jpg"
+[2025-05-22 10:51:35] "Ruta completa: ..\/public\/img\/metodos\/Fhc5481XwAIkIXM_1.jpg"
+[2025-05-22 10:51:35] "Archivo eliminado físicamente: ..\/public\/img\/metodos\/Fhc5481XwAIkIXM_1.jpg"
+[2025-05-22 12:51:36] "Referencia de imagen eliminada en BD para método ID: 38"
+[2025-05-22 12:51:36] "Imagen predeterminada asignada correctamente para el método ID: 38"
+[2025-05-22 10:51:44] "Intento de obtener imagen - ID Método: 38"
+[2025-05-22 10:51:51] "Intento de obtener imagen - ID Método: 38"

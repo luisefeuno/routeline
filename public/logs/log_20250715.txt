@@ -1,0 +1,6 @@
+[2025-07-15 09:17:24] "Intento de borrar imagen - ID Método: 3, Imagen: whatsappContacto.png"
+[2025-07-15 09:17:24] "Ruta completa: ..\/public\/img\/metodos\/whatsappContacto.png"
+[2025-07-15 09:17:24] "Archivo eliminado físicamente: ..\/public\/img\/metodos\/whatsappContacto.png"
+[2025-07-15 11:17:24] "Referencia de imagen eliminada en BD para método ID: 3"
+[2025-07-15 11:17:24] "Imagen predeterminada asignada correctamente para el método ID: 3"
+[2025-07-15 09:18:16] "Intento de obtener imagen - ID Método: 3"

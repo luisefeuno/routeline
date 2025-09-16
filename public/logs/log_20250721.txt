@@ -1,0 +1,7 @@
+[2025-07-21 11:18:11] "Intento de borrar imagen - ID Método: 1, Imagen: 34-Mail Success.png"
+[2025-07-21 11:18:11] "Ruta completa: ..\/public\/img\/metodos\/34-Mail Success.png"
+[2025-07-21 11:18:11] "El fichero no existe - Ruta: ..\/public\/img\/metodos\/34-Mail Success.png"
+[2025-07-21 11:18:39] "Intento de obtener imagen - ID Método: 1"
+[2025-07-21 11:18:57] "Intento de obtener imagen - ID Método: 2"
+[2025-07-21 11:19:17] "Intento de obtener imagen - ID Método: 3"
+[2025-07-21 11:19:42] "Intento de obtener imagen - ID Método: 39"
