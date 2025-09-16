@@ -8,8 +8,8 @@ session_start();
 
 
 <!-- Twitter -->
-<meta name="twitter:site" content="@Routeline">
-<meta name="twitter:creator" content="@Routeline">
+<!-- <meta name="twitter:site" content="@Routeline">
+<meta name="twitter:creator" content="@Routeline"> -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RouteLine Plus">
 <meta name="twitter:description" content="Optimiza la gestión comercial y el control de llamadas con nuestro sistema eficiente y fácil de usar">
@@ -19,7 +19,7 @@ session_start();
 <meta property="og:url" content="https://ra98.es/routeline/view/Home/">
 <meta property="og:title" content="RouteLine Plus">
 <meta property="og:description" content="Optimiza la gestión comercial y el control de llamadas con nuestro sistema eficiente y fácil de usar.">
-
+<meta property="og:type" content="website">
 <meta property="og:image" content="https://ra98.es/routeline/public/img/logorouteline.png">
 <meta property="og:image:secure_url" content="https://ra98.es/routeline/public/img/logorouteline.png">
 <meta property="og:image:type" content="image/png">
@@ -27,8 +27,14 @@ session_start();
 <meta property="og:image:height" content="600">
 
 <!-- Meta -->
-<meta name="description" content="Premium Quality and Responsive UI for Dashboard.">
-<meta name="author" content="ThemePixels">
+<meta name="theme-color" content="#2d3a4b">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="description" content="Optimiza la gestión comercial y el control de llamadas con nuestro sistema eficiente y fácil de usar.">
+<meta name="keywords" content="gestión comercial, control de llamadas, CRM, ventas, productividad">
+<meta name="author" content="RouteLine Plus">
+<meta name="robots" content="index, follow">
+
 
 <title>GESTIÓN COMERCIAL</title>
 
